@@ -1,0 +1,14 @@
+C:\Users\Jiro\RiderProjects\TrainForExam0\Passing\bin\Debug\net10.0\Passing.exe
+C:\Users\Jiro\RiderProjects\TrainForExam0\Passing\bin\Debug\net10.0\Passing.deps.json
+C:\Users\Jiro\RiderProjects\TrainForExam0\Passing\bin\Debug\net10.0\Passing.runtimeconfig.json
+C:\Users\Jiro\RiderProjects\TrainForExam0\Passing\bin\Debug\net10.0\Passing.dll
+C:\Users\Jiro\RiderProjects\TrainForExam0\Passing\bin\Debug\net10.0\Passing.pdb
+C:\Users\Jiro\RiderProjects\TrainForExam0\Passing\obj\Debug\net10.0\Passing.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jiro\RiderProjects\TrainForExam0\Passing\obj\Debug\net10.0\Passing.AssemblyInfoInputs.cache
+C:\Users\Jiro\RiderProjects\TrainForExam0\Passing\obj\Debug\net10.0\Passing.AssemblyInfo.cs
+C:\Users\Jiro\RiderProjects\TrainForExam0\Passing\obj\Debug\net10.0\Passing.csproj.CoreCompileInputs.cache
+C:\Users\Jiro\RiderProjects\TrainForExam0\Passing\obj\Debug\net10.0\Passing.dll
+C:\Users\Jiro\RiderProjects\TrainForExam0\Passing\obj\Debug\net10.0\refint\Passing.dll
+C:\Users\Jiro\RiderProjects\TrainForExam0\Passing\obj\Debug\net10.0\Passing.pdb
+C:\Users\Jiro\RiderProjects\TrainForExam0\Passing\obj\Debug\net10.0\Passing.genruntimeconfig.cache
+C:\Users\Jiro\RiderProjects\TrainForExam0\Passing\obj\Debug\net10.0\ref\Passing.dll

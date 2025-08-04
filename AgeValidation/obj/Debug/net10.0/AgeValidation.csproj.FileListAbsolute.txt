@@ -1,0 +1,14 @@
+C:\Users\Jiro\RiderProjects\TrainForExam0\AgeValidation\bin\Debug\net10.0\AgeValidation.exe
+C:\Users\Jiro\RiderProjects\TrainForExam0\AgeValidation\bin\Debug\net10.0\AgeValidation.deps.json
+C:\Users\Jiro\RiderProjects\TrainForExam0\AgeValidation\bin\Debug\net10.0\AgeValidation.runtimeconfig.json
+C:\Users\Jiro\RiderProjects\TrainForExam0\AgeValidation\bin\Debug\net10.0\AgeValidation.dll
+C:\Users\Jiro\RiderProjects\TrainForExam0\AgeValidation\bin\Debug\net10.0\AgeValidation.pdb
+C:\Users\Jiro\RiderProjects\TrainForExam0\AgeValidation\obj\Debug\net10.0\AgeValidation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jiro\RiderProjects\TrainForExam0\AgeValidation\obj\Debug\net10.0\AgeValidation.AssemblyInfoInputs.cache
+C:\Users\Jiro\RiderProjects\TrainForExam0\AgeValidation\obj\Debug\net10.0\AgeValidation.AssemblyInfo.cs
+C:\Users\Jiro\RiderProjects\TrainForExam0\AgeValidation\obj\Debug\net10.0\AgeValidation.csproj.CoreCompileInputs.cache
+C:\Users\Jiro\RiderProjects\TrainForExam0\AgeValidation\obj\Debug\net10.0\AgeValidation.dll
+C:\Users\Jiro\RiderProjects\TrainForExam0\AgeValidation\obj\Debug\net10.0\refint\AgeValidation.dll
+C:\Users\Jiro\RiderProjects\TrainForExam0\AgeValidation\obj\Debug\net10.0\AgeValidation.pdb
+C:\Users\Jiro\RiderProjects\TrainForExam0\AgeValidation\obj\Debug\net10.0\AgeValidation.genruntimeconfig.cache
+C:\Users\Jiro\RiderProjects\TrainForExam0\AgeValidation\obj\Debug\net10.0\ref\AgeValidation.dll

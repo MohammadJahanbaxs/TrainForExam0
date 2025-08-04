@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "TrainForExam0/1.0.0": {
+        "runtime": {
+          "TrainForExam0.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TrainForExam0/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
